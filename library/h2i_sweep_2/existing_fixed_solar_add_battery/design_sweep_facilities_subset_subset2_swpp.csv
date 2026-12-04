@@ -1,0 +1,6 @@
+existing_plant.azimuth_angle,existing_plant.tilt_angle,existing_plant.dc_ac_ratio,existing_plant.system_capacity_DC,poi_demand.electricity_demand,site.latitude,site.longitude,grid_sell.plant_code,grid_sell.interconnection_size,grid_buy.interconnection_size,grid_buy.plant_code,battery.max_charge_rate,battery.storage_capacity
+60.0,60.0,1.291005291005291,244.0,189.0,37.26609,-98.50019,68498,189.0,189.0,68498,18.9,75.60000000000001
+60.0,60.0,1.291005291005291,244.0,189.0,37.26609,-98.50019,68498,189.0,189.0,68498,47.25,189.0
+60.0,60.0,1.291005291005291,244.0,189.0,37.26609,-98.50019,68498,189.0,189.0,68498,94.5,378.0
+60.0,60.0,1.291005291005291,244.0,189.0,37.26609,-98.50019,68498,189.0,189.0,68498,141.75,567.0
+60.0,60.0,1.291005291005291,244.0,189.0,37.26609,-98.50019,68498,189.0,189.0,68498,189.0,756.0
